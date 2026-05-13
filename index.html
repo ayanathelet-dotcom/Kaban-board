@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="style.css">
+    <title>Kanban</title>
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="left">Kanban</div>
+            <div class="right"><button id="toggle-modal">Add Task</button></div>
+        </nav>
+        <section class="board">
+            <div id="todo" class="task-column">
+                <div class="heading">
+                    <div class="left">To Do</div>
+                    <div class="right count">0</div>
+                </div>
+            </div>
+            <div id="progress" class="task-column">
+                <div class="heading">
+                    <div class="left">In Progress</div>
+                    <div class="right count">0</div>
+                </div>
+            </div>
+            <div id="done" class="task-column">
+                <div class="heading">
+                    <div class="left">Done</div>
+                    <div class="right count">0</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal add-new-task">
+        <div class="bg"></div>
+        <div class="center">
+            <h3>New Task</h3>
+            <input type="text" id="task-title-input" placeholder="Task Title" />
+            <textarea id="task-desk-input" placeholder="Task Description"></textarea>
+            <select id="task-column-select">
+                <option value="todo">To Do</option>
+                <option value="progress">In Progress</option>
+                <option value="done">Done</option>
+            </select>
+            <div class="modal-actions">
+                <button id="cancel-modal" class="secondary">Cancel</button>
+                <button id="add-new-task" class="add-task-btn">Add Task</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="drag-ghost" class="drag-ghost"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
